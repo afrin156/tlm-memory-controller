@@ -1,0 +1,3 @@
+memctrl_sim
+*.vcd
+*.o
